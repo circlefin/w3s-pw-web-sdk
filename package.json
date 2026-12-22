@@ -1,6 +1,6 @@
 {
   "name": "@circle-fin/w3s-pw-web-sdk",
-  "version": "1.1.11",
+  "version": "1.1.12",
   "description": "Javascript/Typescript SDK for Circle Programmable Wallets",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
@@ -35,6 +35,13 @@
   },
   "engines": {
     "node": ">=10.0.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.14.0",
+      "onFail": "warn"
+    }
   },
   "dependencies": {
     "dotenv": "^16.3.1",
