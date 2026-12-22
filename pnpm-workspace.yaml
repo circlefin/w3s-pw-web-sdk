@@ -1,0 +1,19 @@
+pmOnFail: download
+# Supply-chain cooldown: skip versions published in the last 7 days,
+# except Circle's own scopes.
+minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - '@circlefin/*'
+  - '@circle-fin/*'
+  - '@crcl-main/*'
+nodeLinker: hoisted
+autoInstallPeers: false
+allowBuilds:
+  protobufjs: true
+overrides:
+  # These versions are blocked by our package registry's policy:
+  # cross-spawn 7.0.3, form-data 4.0.0, protobufjs 7.3.2 and websocket-driver 0.7.4.
+  'cross-spawn@7': 7.1.2
+  'form-data@4': 4.0.7
+  'protobufjs@7': 7.6.6
+  'websocket-driver@<0.8.0': 0.8.3
