@@ -17,3 +17,9 @@ overrides:
   'form-data@4': 4.0.7
   'protobufjs@7': 7.6.6
   'websocket-driver@<0.8.0': 0.8.3
+  # Security fixes for transitive dependencies. firebase 10 pins
+  # @grpc/grpc-js ~1.9.0 and undici 6.19.7; jest-environment-jsdom 29 pulls parse5 7.
+  # parse5 8 is ESM-only and jsdom 20 require()s it, so tests need Node >= 22.12.
+  '@grpc/grpc-js@1': 1.13.7
+  'undici@6': 6.29.1
+  'parse5@7': 8.1.1
