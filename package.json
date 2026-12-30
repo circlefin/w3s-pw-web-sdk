@@ -47,7 +47,7 @@
     "dotenv": "^16.3.1",
     "firebase": "^10.12.1",
     "jsonwebtoken": "^9.0.2",
-    "uuid": "^9.0.1"
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "@types/jest": "^28.1.7",
